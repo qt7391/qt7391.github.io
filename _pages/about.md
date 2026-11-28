@@ -44,6 +44,6 @@ Prior to Generate, I conducted my doctoral studies at Stanford University under 
 
 ---
 
-> *"Physics is not a description of the universe, but a description of what we can state about the universe."*
+> _"Physics is not a description of the universe, but a description of what we can state about the universe."_
 >
-> — Roger Balian, *Information et entropie en Physique Statistique*, Collège de France, 2018.
+> — Roger Balian, _Information et entropie en Physique Statistique_, Collège de France, 2018.
